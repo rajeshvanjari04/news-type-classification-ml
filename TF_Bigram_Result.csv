@@ -1,0 +1,7 @@
+,Classifiers,Accuracy,Precision,Recall,F1-Score
+5,K-Nearest Neighbours,58.440000000000005,59.89,58.440000000000005,57.79
+2,Random Forest,58.86,82.99,58.86,60.089999999999996
+4,Decision Tree,87.63,90.29,87.63,87.98
+3,Multinomial Naïve Bayes,93.03,93.5,93.03,93.06
+0,Logistic Regression,93.13,93.57,93.13,93.16
+1,MLP Classifier,93.33,93.58999999999999,93.33,93.34
